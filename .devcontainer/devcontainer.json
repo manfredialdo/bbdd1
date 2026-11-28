@@ -1,0 +1,21 @@
+{
+  "name": "BBDD1 - SQL Practice",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "features": {},
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "mtxr.sqltools",
+        "mtxr.sqltools-driver-sqlite",
+        "cweijan.vscode-database-client2"
+      ],
+      "settings": {
+        "editor.tabSize": 2,
+        "files.associations": {
+          "*.sql": "sql"
+        }
+      }
+    }
+  },
+  "postCreateCommand": "sqlite3 --version || sudo apt-get update && sudo apt-get install -y sqlite3"
+}
